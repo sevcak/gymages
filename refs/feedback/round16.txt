@@ -1,0 +1,2 @@
+front-squat: pose=ok gear=ok
+arnold-press: pose=ok gear=ok

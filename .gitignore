@@ -1,0 +1,50 @@
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated build output (blend files, renders, caches, logs, review sheets)
+build/
+assets/blender/_debug/
+*.log
+preview.png
+
+# Blender autosave/backup files
+*.blend1
+*.blend2
+*.blend@
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Machine-specific setup (written by setup.sh)
+third_party/
+.mcp.json
+.claude/settings.local.json
+
+# Reference photos: downloaded on demand or kept local, never committed
+refs/photos/*.jpg
+refs/photos/inbox/
+refs/photos/candidates/
+refs/photos/sources/*
+!refs/photos/sources/ATTRIBUTION.md
+
+# Generated art: every user generates their own from their own references
+final/
+assets/blender/*.svg
+legacy/stick-figures/svg/

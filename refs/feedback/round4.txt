@@ -1,0 +1,80 @@
+ab-wheel: pose=ok gear=ok
+arnold-press: pose=fix gear=ok | Shoulders look dislocated. the shoulders should be a bit lower, I think this should be doable by not making him strech the arms so much up.
+back-extension: pose=ok gear=ok
+barbell-row: pose=ok gear=ok
+bench-dip: pose=ok gear=ok
+bench-press: pose=ok gear=ok
+bicep-curl: pose=ok gear=ok
+bulgarian-split-squat: pose=ok gear=ok
+cable-crunch: pose=ok gear=ok
+cable-curl: pose=ok gear=ok
+cable-fly: pose=ok gear=ok
+cable-kickback: pose=ok gear=ok
+cable-lateral-raise: pose=ok gear=ok
+chest-dip: pose=fix gear=ok | His shoulders still look dislocated, he is going a bit too deep.
+chin-up: pose=fix gear=ok | His head is clipping through the bar.
+close-grip-bench-press: pose=ok gear=ok
+close-grip-lat-pulldown: pose=ok gear=ok
+concentration-curl: pose=ok gear=ok
+crunch: pose=ok gear=ok
+deadlift: pose=ok gear=ok
+decline-bench-press: pose=ok gear=fix | Now it looks like there is some pillows on the bench. It should be just the bench.
+decline-sit-up: pose=fix gear=fix | Bump: His legs should be bent much more, the place where the fett latch on is too high.
+dumbbell-bench-press: pose=ok gear=ok
+dumbbell-fly: pose=fix gear=ok | His head should be laying on the bench and his feet planted on the gorund
+dumbbell-overhead-tricep-extension: pose=ok gear=ok
+dumbbell-shrug: pose=ok gear=ok
+ez-bar-curl: pose=fix gear=ok | He is not geipping the EZ bar properly.
+face-pull: pose=ok gear=ok
+front-raise: pose=ok gear=ok
+front-squat: pose=fix gear=ok | his hands are in an awkward position, let's just have them in close fists and going straight from the arm, not bent.
+glute-bridge: pose=ok gear=ok
+goblet-squat: pose=ok gear=ok
+hack-squat: pose=ok gear=ok
+hammer-curl: pose=ok gear=ok
+hanging-leg-raise: pose=ok gear=ok
+hip-abduction-machine: pose=ok gear=ok
+hip-adduction-machine: pose=ok gear=ok
+hip-thrust: pose=ok gear=ok
+incline-bench-press: pose=ok gear=ok
+incline-dumbbell-curl: pose=ok gear=ok
+incline-dumbbell-press: pose=ok gear=ok
+inverted-row: pose=ok gear=ok
+kettlebell-swing: pose=ok gear=ok
+lat-pulldown: pose=ok gear=ok
+lateral-raise: pose=ok gear=ok
+leg-extension: pose=ok gear=ok
+leg-press: pose=ok gear=ok
+lying-leg-curl: pose=ok gear=ok
+lying-leg-raise: pose=ok gear=ok
+machine-chest-press: pose=ok gear=fix | The weight rack is missing.
+machine-row: pose=ok gear=ok
+machine-shoulder-press: pose=ok gear=ok
+one-arm-dumbbell-row: pose=ok gear=ok
+overhead-press: pose=fix gear=ok | Shoulders look dislocated. the shoulders should be a bit lower, I think this should be doable by not making him strech the arms so much up.
+overhead-tricep-extension: pose=ok gear=fix | The joint from whcih the cable is starting should be moved all the way down.
+pec-deck: pose=ok gear=ok
+preacher-curl: pose=ok gear=fix | This should be a straight barbell, bot an EZ barbell.
+pull-up: pose=ok gear=ok
+push-up: pose=fix gear=ok | Bump: The hands should be positioned a bit more back, a bit more towards his lower body.
+rear-delt-fly: pose=fix gear=fix | Bump: His arme should be more straight and not raised so high. Also, he should be leaning more forward.
+reverse-pec-deck: pose=ok gear=ok
+romanian-deadlift: pose=ok gear=ok
+rope-tricep-pushdown: pose=ok gear=ok
+russian-twist: pose=fix gear=ok | bump: he should be grabbiong the plate more firmly. let's also make the plate a bit smaller.
+seated-calf-raise: pose=ok gear=fix | The plate part is levitating, anbd there is no p[lace to place it on when it is not lifted.
+seated-dumbbell-press: pose=ok gear=ok
+seated-leg-curl: pose=ok gear=fix | The cylinders that he is puishinv backwards by the curl should be a bit lower.
+seated-row: pose=ok gear=ok
+shrug: pose=ok gear=ok
+skull-crusher: pose=ok gear=ok
+squat: pose=fix gear=ok | THe barbell should be laid on his upper back and shoulders.
+standing-calf-raise: pose=ok gear=ok
+step-up: pose=ok gear=ok
+straight-arm-pulldown: pose=ok gear=ok
+sumo-deadlift: pose=ok gear=ok
+t-bar-row: pose=ok gear=fix | bump: The bars by which he is holding the machine are missing.
+tricep-kickback: pose=ok gear=ok
+tricep-pushdown: pose=ok gear=ok
+upright-row: pose=ok gear=ok
+walking-lunge: pose=ok gear=ok

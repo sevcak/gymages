@@ -1,0 +1,2 @@
+arnold-press: fix | His shoulders should be a it lower.
+front-squat: fix | Now the arms are not even crossing.

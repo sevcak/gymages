@@ -1,0 +1,5 @@
+arnold-press: fix | His armsa are pushing too much forward, he should be lifting the dumbbells straight up.
+chest-dip: fix | bump: The triceps bulges a bit too much.
+dumbbell-fly: fix | IUt looks like his left arm is broken. also, he should be lying a bit higher up on the bench.
+front-squat: fix | both of his hands and forearms should be in front of the bar. We should also be looking from a bit higher up.
+t-bar-row: fix | The plate is now missing.

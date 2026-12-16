@@ -1,0 +1,2 @@
+arnold-press: fix | This shoulders should go a bit forward.
+front-squat: fix | The hands are clipping through each other.

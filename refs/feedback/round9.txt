@@ -1,0 +1,2 @@
+arnold-press: fix | his arms are spreading a bot far apart top the sides. They should be closer.
+front-squat: fix | The bar should sit a little bit higher.

@@ -1,0 +1,9 @@
+arnold-press: pose=fix | His arms should be more straight, not bent.
+chest-dip: pose=fix | The triceps bulges a bit too much.
+chin-up: pose=fix | It looks like his wrists are too thin.
+decline-bench-press: pose=fix | Now his butt is agian flying in the air, let's move it a bit lower, so it's laying on the bench.
+dumbbell-fly: pose=fix | completely wrong the pose because it doesn't even look like a chest fly anymore and his head is again leaning too much back
+front-squat: pose=fix | It looks like the bar is clipping through his shoulders now.
+russian-twist: pose=fix | Instead of making him hold the plate more firmly, you made some weird holes in the plate which don't make sense.
+squat: pose=fix | The bar is still too high, it's not touching his back.
+t-bar-row: pose=fix | The handles are going downwards from the bar, but they should be going upwards; too much going on for an icon.

@@ -1,0 +1,2 @@
+arnold-press: fix | his arms should go a bit more forward.
+front-squat: fix | The bar is clipping through the character. It should be placed a bit more to the front

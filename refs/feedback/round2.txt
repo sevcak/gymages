@@ -1,0 +1,80 @@
+ab-wheel: pose=ok gear=ok
+arnold-press: pose=- gear=ok
+back-extension: pose=fix gear=ok | The body is clipping a bit trhioufh the machine.
+barbell-row: pose=fix gear=ok | The arms are drwn too much back.
+bench-dip: pose=fix gear=ok | TYhe shoulders look like they are dislocated.
+bench-press: pose=ok gear=ok
+bicep-curl: pose=fix gear=ok | The camera should look a bit more from the front.
+bulgarian-split-squat: pose=fix gear=ok | Much better, but he is still a little tiny bit tilted as if on a small slope.
+cable-crunch: pose=fix gear=ok | Much better, but he should be more curled up towards the ground.
+cable-curl: pose=ok gear=ok
+cable-fly: pose=ok gear=ok
+cable-kickback: pose=fix gear=ok | Very nice, but his arm should hold on to the machine thing, because now he is grabbing the air.
+cable-lateral-raise: pose=fix gear=fix | I whink we are using the wrong photo here. Let's instead have this be a one armed lateral raise where the character will stand beind the cable machine.
+chest-dip: pose=fix gear=ok | His shoulders look dislocated.
+chin-up: pose=ok gear=ok
+close-grip-bench-press: pose=fix gear=ok | Grip on the bar should be closer together.
+close-grip-lat-pulldown: pose=ok gear=fix | We should use the wide pulldown bar here, but keep a close grip on it. In  the currecnt verions, it is not visible what he is pulling.
+concentration-curl: pose=ok gear=ok
+crunch: pose=fix gear=ok | his arms are too much in the back.
+deadlift: pose=ok gear=ok
+decline-bench-press: pose=ok gear=ok
+decline-sit-up: pose=fix gear=fix | His legs should be bent much more, the place where the fett latch on is too high.
+dumbbell-bench-press: pose=ok gear=ok
+dumbbell-fly: pose=fix gear=fix | his head is bent back over unnaturally. The bench should also be a liitle bit longer.
+dumbbell-overhead-tricep-extension: pose=ok gear=ok
+dumbbell-shrug: pose=fix gear=ok | He should be holding the dumbels in a bit more horizontal position.
+ez-bar-curl: pose=ok gear=wrong |  This is not an ez-bar but a straight barbell bar. Make it an ez-bar, which is supposed to be wavy.
+face-pull: pose=ok gear=ok
+front-raise: pose=ok gear=ok
+front-squat: pose=fix gear=ok | Better, but the barshould be on fronfo him, under his chin, on top of his shoulders.
+glute-bridge: pose=fix gear=ok | His hands and feet should be placed flat on the ground, currently they are not.
+goblet-squat: pose=fix gear=ok | The dumbbell shoul be helt a tiny bit lower.
+hack-squat: pose=fix gear=fix | Parts of the machine are missing. His hands should be grabing the helper grip bars, but those are missing too.
+hammer-curl: pose=ok gear=ok
+hanging-leg-raise: pose=ok gear=fix | The the pull up bar steup should be taller.
+hip-abduction-machine: pose=ok gear=ok
+hip-adduction-machine: pose=fix gear=fix | He should be grabbing the helper grib bars, buyt they are missing.
+hip-thrust: pose=ok gear=ok
+incline-bench-press: pose=fix gear=ok | The camera should be looking more from the front.
+incline-dumbbell-curl: pose=fix gear=ok | The arm which he currntly uses to lift the dumbbell should have the hand turned inwards, towards him.
+incline-dumbbell-press: pose=fix gear=ok | The dumbbellls should be held more horizontally.
+inverted-row: pose=fix gear=fix | the setup with the bar should be much taller, and he should be raising his head and upper body toward the bar, not his feet up in the air.
+kettlebell-swing: pose=fix gear=ok | The camera should look more form the front.
+lat-pulldown: pose=ok gear=fix | The pulldown bar is missing the bent ends.
+lateral-raise: pose=fix gear=ok | The camera should look more form the front.
+leg-extension: pose=ok gear=ok
+leg-press: pose=fix gear=ok | One of his led is not placed on the  platform he is supposed to be pushing.
+lying-leg-curl: pose=ok gear=ok
+lying-leg-raise: pose=fix gear=wrong | Let's just place him on the ground instead of the bench.
+machine-chest-press: pose=ok gear=wrong | This photo uses a very wied machine, let's chose a different one.
+machine-row: pose=fix gear=wrong | This photo uses a very wied machine, let's chose a different one.
+machine-shoulder-press: pose=fix gear=wrong | This photo uses a very wied machine, let's chose a different one.
+one-arm-dumbbell-row: pose=fix gear=fix | The bench should be a bit less tall and a bit longer. His hand should be placed on the bench properly.
+overhead-press: pose=fix gear=ok | His shoulders look dislocated.
+overhead-tricep-extension: pose=fix gear=fix | Wrong handle on the cable. It chould be the rope handle, not the lat pulldown bar.
+pec-deck: pose=ok gear=ok
+preacher-curl: pose=fix gear=fix |  Only oine arm is leaning on the arm rest and the barbell is clipping through his head. The arm rest should be wider .
+pull-up: pose=fix gear=fix | He should be leaning a bit more forward. The setup with the bar should be taller.
+push-up: pose=fix gear=ok | The hands should be positioned a bit more back, a bit more towards his lower body.
+rear-delt-fly: pose=fix gear=fix | The bench should bo a bit more horizontal, this way he is almost standing, not leaning on the bench.
+reverse-pec-deck: pose=fix gear=fix | We are looking from the opposite side. We should be looking at him from the back.
+romanian-deadlift: pose=fix gear=ok | Let's use a position when the barbell is down, so it is reckognizable this is a romanian deadlift,  not regular deadlift.
+rope-tricep-pushdown: pose=ok gear=ok
+russian-twist: pose=fix gear=ok | He looks like he is levitating and and is not grabbing the plate properly, it is flying.
+seated-calf-raise: pose=fix gear=wrong | The plates are placed at the wrong position.
+seated-dumbbell-press: pose=fix gear=ok | The dumbbells should be held mor ehorizontally.
+seated-leg-curl: pose=ok gear=ok
+seated-row: pose=fix gear=ok | The angles of the character ans the machine don't line up.
+shrug: pose=ok gear=ok
+skull-crusher: pose=fix gear=ok | his legs are dlying in the air, they should be placed on the ground.
+squat: pose=fix gear=ok | The barbell should be blaced on his upper back and sholders.
+standing-calf-raise: pose=fix gear=fix | Where the machine is placed on his shoulders, it is clipping through him  a bit. aslo, he is not gripping the shoulder things properly.
+step-up: pose=ok gear=ok
+straight-arm-pulldown: pose=ok gear=ok
+sumo-deadlift: pose=fix gear=ok | He should be stanging more upright.
+t-bar-row: pose=fix gear=ok | THe plate is clipping throuhg him, he should not be lifting the thing so high up.
+tricep-kickback: pose=fix gear=ok | We should be looking at him from the opposite side.
+tricep-pushdown: pose=ok gear=ok
+upright-row: pose=ok gear=ok
+walking-lunge: pose=fix gear=ok | He looks like his climbing a slope, not like he is doing it on flat ground.

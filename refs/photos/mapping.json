@@ -1,0 +1,464 @@
+{
+ "_about": "Our exercise slug -> free-exercise-db id (github.com/yuhonas/free-exercise-db, Unlicense). Each entry has images 0.jpg (start) and 1.jpg (end). 'note' marks approximate matches. Personal use only. 'level' = which support is made level when placing the posed body (see tools/blender/mhr_retarget.py up_vector); 'pitch' = extra tilt in degrees (decline benches). 'stand' = centre of mass (plus 'load' = weight in the hands / body mass) straight above the feet. 'sym' = mirror the arms to their average (symmetric two-handed lifts).",
+ "ab-wheel": {
+  "id": "Ab_Roller",
+  "level": "knees_hands"
+ },
+ "arnold-press": {
+  "id": "Dumbbell_Shoulder_Press",
+  "level": "thighs",
+  "sym": true,
+  "arms_forward": 10,
+  "shoulders_forward": 4,
+  "shoulders_down": 3
+ },
+ "back-extension": {
+  "id": "Hyperextensions_Back_Extensions",
+  "level": "none"
+ },
+ "barbell-row": {
+  "id": "Bent_Over_Barbell_Row",
+  "level": "stand",
+  "load": 0.6,
+  "blend": 0.65
+ },
+ "bench-dip": {
+  "id": "Bench_Dips",
+  "level": "none",
+  "spread": 0.4
+ },
+ "bench-press": {
+  "id": "Barbell_Bench_Press_-_Medium_Grip",
+  "level": "back"
+ },
+ "bicep-curl": {
+  "id": "Dumbbell_Bicep_Curl",
+  "level": "stand",
+  "load": 0.2
+ },
+ "bulgarian-split-squat": {
+  "id": "Split_Squat_with_Dumbbells",
+  "note": "rear foot on the floor, not on a bench",
+  "level": "lunge",
+  "load": 0.2
+ },
+ "burpee": {
+  "id": null,
+  "note": "Wikimedia Commons burpee sequence: squat hands down -> plank thrust",
+  "level": "plank",
+  "files": [
+   "commons:Burpee 3 Hands Grounded.jpg",
+   "commons:Burpee 5 Thrust.jpg"
+  ]
+ },
+ "cable-crunch": {
+  "id": "Cable_Crunch",
+  "level": "kneel",
+  "curl": 8
+ },
+ "cable-curl": {
+  "id": "Standing_Biceps_Cable_Curl",
+  "level": "stand",
+  "load": 0.25
+ },
+ "cable-fly": {
+  "id": "Cable_Crossover",
+  "level": "stand",
+  "load": 0.15
+ },
+ "cable-kickback": {
+  "id": "One-Legged_Cable_Kickback",
+  "level": "stand_one"
+ },
+ "cable-lateral-raise": {
+  "id": null,
+  "note": "one-arm side lateral pose, dumbbell replaced by a low cable; free hand holds the column",
+  "level": "stand",
+  "files": [
+   "fedb:One-Arm_Side_Laterals/0.jpg",
+   "fedb:One-Arm_Side_Laterals/1.jpg"
+  ],
+  "load": 0.1
+ },
+ "chest-dip": {
+  "id": "Dips_-_Chest_Version",
+  "level": "none",
+  "spread": 0.3,
+  "blend": 0.55,
+  "sym": true,
+  "roll_upright": true,
+  "untwist": true,
+  "elbows": 95
+ },
+ "chin-up": {
+  "id": "Chin-Up",
+  "level": "hang",
+  "blend": 0.85,
+  "forearm_twist": 0.6
+ },
+ "close-grip-bench-press": {
+  "id": "Close-Grip_Barbell_Bench_Press",
+  "level": "back",
+  "sym": true
+ },
+ "close-grip-lat-pulldown": {
+  "id": "Close-Grip_Front_Lat_Pulldown",
+  "level": "thighs",
+  "sym": true
+ },
+ "concentration-curl": {
+  "id": "Concentration_Curls",
+  "level": "thighs"
+ },
+ "crunch": {
+  "id": "Crunches",
+  "level": "back",
+  "hands_to_head": true
+ },
+ "deadlift": {
+  "id": "Barbell_Deadlift",
+  "level": "stand",
+  "load": 1.0
+ },
+ "decline-bench-press": {
+  "id": "Decline_Barbell_Bench_Press",
+  "level": "back",
+  "pitch": -20
+ },
+ "decline-sit-up": {
+  "id": "Decline_Crunch",
+  "note": "decline crunch, shorter range than a sit-up",
+  "level": "back",
+  "pitch": -25,
+  "bend_knees": 0,
+  "feet_below_hips": 0.15
+ },
+ "dumbbell-bench-press": {
+  "id": "Dumbbell_Bench_Press",
+  "level": "back"
+ },
+ "dumbbell-fly": {
+  "id": "Dumbbell_Flyes",
+  "level": "back",
+  "neutral_head": true,
+  "legs_down": true,
+  "fly_open": true,
+  "flat_trunk": true
+ },
+ "dumbbell-overhead-tricep-extension": {
+  "id": "Standing_Dumbbell_Triceps_Extension",
+  "level": "stand",
+  "load": 0.15
+ },
+ "dumbbell-shrug": {
+  "id": "Dumbbell_Shrug",
+  "level": "stand",
+  "load": 0.4
+ },
+ "ez-bar-curl": {
+  "id": "EZ-Bar_Curl",
+  "level": "stand",
+  "load": 0.3,
+  "sym": true
+ },
+ "face-pull": {
+  "id": "Face_Pull",
+  "level": "stand",
+  "load": 0.2
+ },
+ "front-raise": {
+  "id": "Front_Dumbbell_Raise",
+  "level": "stand",
+  "load": 0.15
+ },
+ "front-squat": {
+  "id": null,
+  "files": [
+   "sources/front_squat_front.png",
+   "sources/front_squat_side.png"
+  ],
+  "level": "feet",
+  "load": 0.8,
+  "head_level": true,
+  "chin_up": 10,
+  "note": "Local photo, not redistributed: put your own photo at this path to re-pose."
+ },
+ "glute-bridge": {
+  "id": "Butt_Lift_Bridge",
+  "level": "shoulders_feet"
+ },
+ "goblet-squat": {
+  "id": "Goblet_Squat",
+  "level": "stand",
+  "load": 0.25,
+  "close_fingers": 0.6
+ },
+ "hack-squat": {
+  "id": "Hack_Squat",
+  "level": "none"
+ },
+ "hammer-curl": {
+  "id": "Hammer_Curls",
+  "level": "stand",
+  "load": 0.2
+ },
+ "hanging-leg-raise": {
+  "id": "Hanging_Leg_Raise",
+  "level": "hang"
+ },
+ "hip-abduction-machine": {
+  "id": "Thigh_Abductor",
+  "level": "thighs"
+ },
+ "hip-adduction-machine": {
+  "id": "Thigh_Adductor",
+  "level": "thighs"
+ },
+ "hip-thrust": {
+  "id": "Barbell_Hip_Thrust",
+  "level": "feet"
+ },
+ "incline-bench-press": {
+  "id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+  "level": "thighs",
+  "sym": true
+ },
+ "incline-dumbbell-curl": {
+  "id": "Incline_Dumbbell_Curl",
+  "level": "thighs"
+ },
+ "incline-dumbbell-press": {
+  "id": "Incline_Dumbbell_Press",
+  "level": "thighs",
+  "sym": true
+ },
+ "inverted-row": {
+  "id": null,
+  "level": "supine_line",
+  "files": [
+   "url:https://raw.githubusercontent.com/everkinetic/data/main/src/images-web/body-row-2.png",
+   "url:https://raw.githubusercontent.com/everkinetic/data/main/src/images-web/body-row-1.png"
+  ],
+  "note": "Everkinetic body row (frames swapped: rendered end frame = chest at the bar)",
+  "pitch": 30,
+  "straight_body": true
+ },
+ "kettlebell-swing": {
+  "id": "One-Arm_Kettlebell_Swings",
+  "note": "one-arm swing",
+  "level": "stand",
+  "load": 0.2
+ },
+ "lat-pulldown": {
+  "id": "Wide-Grip_Lat_Pulldown",
+  "level": "thighs",
+  "sym": true
+ },
+ "lateral-raise": {
+  "id": "Side_Lateral_Raise",
+  "level": "stand",
+  "load": 0.15,
+  "blend": 0.8
+ },
+ "leg-extension": {
+  "id": "Leg_Extensions",
+  "level": "thighs"
+ },
+ "leg-press": {
+  "id": "Leg_Press",
+  "level": "none"
+ },
+ "lying-leg-curl": {
+  "id": "Lying_Leg_Curls",
+  "level": "front"
+ },
+ "lying-leg-raise": {
+  "id": "Flat_Bench_Lying_Leg_Raise",
+  "note": "on a bench, not the floor",
+  "level": "back"
+ },
+ "machine-chest-press": {
+  "id": null,
+  "level": "thighs",
+  "sym": true,
+  "files": [
+   "url:https://raw.githubusercontent.com/everkinetic/data/main/src/images-web/machine-bench-press-1.png",
+   "url:https://raw.githubusercontent.com/everkinetic/data/main/src/images-web/machine-bench-press-2.png"
+  ],
+  "note": "Everkinetic drawing (seated chest press machine)"
+ },
+ "machine-row": {
+  "id": null,
+  "level": "sit_floor",
+  "files": [
+   "sources/pexels_seated_row_end.png",
+   "sources/pexels_seated_row_end.png"
+  ],
+  "note": "Pexels photo from the user: end of a seated row (handles at the torso, feet on footplates); only the end frame is used Local photo, not redistributed: put your own photo at this path to re-pose.",
+  "sym": true
+ },
+ "machine-shoulder-press": {
+  "id": null,
+  "level": "thighs",
+  "sym": true,
+  "files": [
+   "url:https://raw.githubusercontent.com/everkinetic/data/main/src/images-web/seated-shoulder-press-machine-1.png",
+   "url:https://raw.githubusercontent.com/everkinetic/data/main/src/images-web/seated-shoulder-press-machine-2.png"
+  ],
+  "note": "Everkinetic drawing",
+  "feet_to_floor": true
+ },
+ "one-arm-dumbbell-row": {
+  "id": "One-Arm_Dumbbell_Row",
+  "level": "none"
+ },
+ "overhead-press": {
+  "id": "Standing_Military_Press",
+  "level": "stand",
+  "load": 0.5,
+  "sym": true,
+  "spread": 0.6,
+  "blend": 0.75
+ },
+ "overhead-tricep-extension": {
+  "id": "Cable_Rope_Overhead_Triceps_Extension",
+  "level": "stand",
+  "load": 0.2,
+  "sym": "high"
+ },
+ "pec-deck": {
+  "id": "Butterfly",
+  "level": "thighs",
+  "sym": true
+ },
+ "preacher-curl": {
+  "id": "Preacher_Curl",
+  "level": "thighs",
+  "sym": true,
+  "blend": 0.8
+ },
+ "pull-up": {
+  "id": "Pullups",
+  "level": "hang"
+ },
+ "push-up": {
+  "id": "Pushups",
+  "level": "plank",
+  "hands_back": 28,
+  "relevel": false
+ },
+ "rear-delt-fly": {
+  "id": "Reverse_Flyes",
+  "level": "feet",
+  "note": "chest-supported on an incline bench",
+  "blend": 0.5,
+  "sym": true,
+  "max_elbow": 20
+ },
+ "reverse-pec-deck": {
+  "id": "Reverse_Machine_Flyes",
+  "level": "thighs",
+  "sym": true
+ },
+ "romanian-deadlift": {
+  "id": null,
+  "level": "stand",
+  "load": 0.7,
+  "files": [
+   "fedb:Romanian_Deadlift/1.jpg",
+   "fedb:Romanian_Deadlift/0.jpg"
+  ],
+  "note": "free-exercise-db frames swapped: rendered end frame = bar low"
+ },
+ "rope-tricep-pushdown": {
+  "id": "Triceps_Pushdown_-_Rope_Attachment",
+  "level": "stand",
+  "load": 0.25
+ },
+ "russian-twist": {
+  "id": "Russian_Twist",
+  "level": "balance_seat"
+ },
+ "seated-calf-raise": {
+  "id": "Seated_Calf_Raise",
+  "level": "thighs"
+ },
+ "seated-dumbbell-press": {
+  "id": "Seated_Dumbbell_Press",
+  "level": "thighs",
+  "sym": true
+ },
+ "seated-leg-curl": {
+  "id": "Seated_Leg_Curl",
+  "level": "thighs"
+ },
+ "seated-row": {
+  "id": "Seated_Cable_Rows",
+  "level": "sit_floor"
+ },
+ "shrug": {
+  "id": "Barbell_Shrug",
+  "level": "stand",
+  "load": 0.8
+ },
+ "skull-crusher": {
+  "id": "EZ-Bar_Skullcrusher",
+  "level": "back",
+  "legs_down": true
+ },
+ "squat": {
+  "id": "Barbell_Squat",
+  "level": "stand",
+  "load": 1.0
+ },
+ "standing-calf-raise": {
+  "id": null,
+  "level": "upright",
+  "files": [
+   "sources/pexels_standing_calf_end.png",
+   "sources/pexels_standing_calf_end.png"
+  ],
+  "note": "Pexels photo from the user: top of a standing calf raise on a machine (stack behind, lever over the shoulders) Local photo, not redistributed: put your own photo at this path to re-pose."
+ },
+ "step-up": {
+  "id": "Dumbbell_Step_Ups",
+  "level": "feet"
+ },
+ "straight-arm-pulldown": {
+  "id": "Straight-Arm_Pulldown",
+  "level": "stand",
+  "load": 0.2
+ },
+ "sumo-deadlift": {
+  "id": "Sumo_Deadlift",
+  "level": "stand",
+  "load": 2.0,
+  "roll_upright": true
+ },
+ "t-bar-row": {
+  "id": "T-Bar_Row_with_Handle",
+  "level": "stand",
+  "load": 0.5,
+  "blend": 0.7
+ },
+ "tricep-kickback": {
+  "id": "Tricep_Dumbbell_Kickback",
+  "level": "none"
+ },
+ "tricep-pushdown": {
+  "id": "Triceps_Pushdown",
+  "level": "stand",
+  "load": 0.25
+ },
+ "upright-row": {
+  "id": "Upright_Barbell_Row",
+  "level": "stand",
+  "load": 0.4
+ },
+ "walking-lunge": {
+  "id": "Dumbbell_Lunges",
+  "level": "lunge",
+  "note": "dumbbell lunge (side view; the bodyweight walking-lunge photo reads as standing)",
+  "load": 0.2
+ }
+}

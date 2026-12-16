@@ -1,0 +1,5 @@
+arnold-press: fix | Now the arms are pushing too much backwards. Let's gave him push a bit more to the front.
+chest-dip: fix | His arms should bend a bit more in the elbows.
+dumbbell-fly: fix | tHis hands should be rotated with ther palms facing upwards.
+front-squat: fix | His arms ar enow not crodded over. They must be crossedt over on the front like in the reference.
+t-bar-row: fix | The plate is too low, it now looks like hi is pulling it up by the bar.

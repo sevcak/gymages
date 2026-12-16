@@ -1,0 +1,3 @@
+arnold-press: fix | hiw arms should be bent atiny tiny bit at the elbows and the dumbbells should be held horizontally to the grond
+chest-dip: fix | bump: His arms should bend a bit more in the elbows.
+front-squat: fix | His arms are clipping trhough each other.
