@@ -4,7 +4,7 @@
     python bootstrap.py --blender "C:/Program Files/Blender Foundation/Blender 5.3/blender.exe"
 
 Does:
-  1. .venv with the Python deps (numpy, shapely) and the Blender MCP server (blender-mcp)
+  1. .venv with the Python deps (numpy) and the Blender MCP server (blender-mcp)
   2. checks Blender >= 5.1; installs the MPFB 2 add-on from extensions.blender.org if missing
   3. installs and enables Blender Lab's MCP add-on in Blender (unless it is already there)
   4. writes .mcp.json (gitignored, absolute paths) so Claude Code gets the `blender` MCP server

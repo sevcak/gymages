@@ -132,9 +132,8 @@ Code-built poses (hand-placed IK targets) kept producing impossible joints, such
 
 Judge poses from the numbers (`build/mhr/*.json`: per-segment error against the photo, knee/elbow flexion) and from the shaded renders, not from the line art.
 
-## Earlier attempts
+## Earlier attempt
 
-`legacy/stick-figures/` holds the code of the first approach: 2D stick figures from joint angles and IK,
-drawn with shapely. The second approach, poses set by hand with IK targets in Blender, is still in
-`tools/blender/poses*.py` and `render.py` (output in `assets/blender/`). Both are kept to show why the
-pipeline moved to photo-based poses.
+Before the photo pipeline, poses were set by hand with IK targets in Blender. That code is still in
+`tools/blender/poses*.py` and `render.py` (output in `assets/blender/`), and it shows why the pipeline
+moved to photo-based poses.

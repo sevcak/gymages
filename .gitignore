@@ -47,4 +47,3 @@ refs/photos/sources/*
 # Generated art: every user generates their own from their own references
 final/
 assets/blender/*.svg
-legacy/stick-figures/svg/
