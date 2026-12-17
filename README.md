@@ -44,6 +44,9 @@ changes.
    browser and export the notes; the next round re-renders only what isn't approved yet.
    `--finalize` copies approved art to `final/`.
 
+The work was done with an LLM coding agent driving Blender through the Blender MCP. What we learned is
+written into project skill files (`.claude/skills/`), so the next session starts from it.
+
 ### Annotating muscle lines
 
 Contours alone don't make an athlete, so the muscle lines are annotated on the 3D model itself. In
@@ -59,9 +62,6 @@ preview of six camera views redraws about a quarter of a second after every chan
 project's saved `groove_curves.json`); green are marked edges.
 Right: the live preview, which draws the same processed strokes as the final SVG export. See
 [Edge-mark (muscle line) control](#edge-mark-muscle-line-control) for how to use it.*
-
-The work was done with an LLM coding agent driving Blender through the Blender MCP. What we learned is
-written into project skill files (`.claude/skills/`), so the next session starts from it.
 
 ## What failed, and how we fixed it
 
