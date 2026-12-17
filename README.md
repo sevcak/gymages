@@ -1,10 +1,16 @@
 # gymages: exercise line art from photos
 
+<p align="center">
+  <img src="docs/img/blender-stages.png" alt="The MPFB athlete in Blender: rigged in rest pose, posed with a barbell and shaded, and the resulting white Line Art SVG" width="100%">
+</p>
+<p align="center"><sub>Blender's side of the pipeline, rendered by the repo's own scripts on a hand-set deadlift pose (no photo involved).</sub></p>
+
 Original line-art illustrations of 81 gym exercises (a faceless, muscular athlete drawn as white tapered
 lines), made by an LLM coding agent driving Blender: photo → 3D pose (SAM 3D Body) → rigged character →
 equipment → Line Art SVG → human review rounds.
 
-**This repo contains the tool only: no reference images and no generated illustrations.** You bring
+**This repo contains the tool only: no reference images and no generated illustrations** (the README
+images in `docs/img/` come from a hand-set pose, not from any photo). You bring
 your own reference photos or drawings and generate the art yourself (see "Reference images and
 licensing" below). Finished art is written to `final/svg/` and `final/png/`, which are gitignored.
 
@@ -17,6 +23,8 @@ copyrighted, so we can't trace them. We wanted original art that we could regene
 changes.
 
 ## The pipeline
+
+![gymages pipeline: reference photo, 3D pose (tools/comfy/client.py), retarget (tools/blender/mhr_retarget.py), equipment and Line Art (tools/photo_render.py, tools/blender/audit.py), review rounds (tools/review_round.py)](docs/img/pipeline.svg)
 
 1. **Reference photo.** Each exercise is mapped to a start and end photo from the openly licensed
    free-exercise-db (`refs/photos/mapping.json`). The mapping also says which body part rests on

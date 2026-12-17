@@ -47,6 +47,7 @@ Update them when you learn something new, so the next person gets it too.
   [exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset) may be used. Its GIFs and thumbnails are © Gym visual.
   Never trace them or use them as pose references. Poses come from code, or from the free-exercise-db photos via the ComfyUI pipeline.
 - **No images in git.** Reference images and generated art (`assets/blender/`, `final/`) stay local; the code and `mapping.json` are the source of truth.
+  The only images in git are the README images in `docs/img/`, made from hand-set poses with no reference photo.
   Figma, if you use it, is only for review and polish.
 - **Style.** Muscular, faceless athlete, usually in three-quarter view. There is no shorts mesh: the shorts are drawn as lines on the skin
   (`kit.GARMENT`): a waistband below the navel and hems above the knees, with nothing in between.
