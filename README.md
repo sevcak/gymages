@@ -44,6 +44,22 @@ changes.
    browser and export the notes; the next round re-renders only what isn't approved yet.
    `--finalize` copies approved art to `final/`.
 
+### Annotating muscle lines
+
+Contours alone don't make an athlete, so the muscle lines are annotated on the 3D model itself. In
+Blender's Gymages tab you either mark mesh edges or draw curves straight on the body (strokes snap to
+the surface and are mirrored left/right). Each annotation becomes part of the Line Art, and a live
+preview of six camera views redraws about a quarter of a second after every change.
+
+<p align="center">
+  <img src="docs/img/annotate-live-preview.gif" alt="Drawing muscle-line curves on the athlete in Blender (left, orange strokes) while the live Line Art preview of six views updates (right)" width="100%">
+</p>
+
+*Left: curves (orange) being drawn on the chest and abs of the editable athlete (a replay of the
+project's saved `groove_curves.json`); green are marked edges.
+Right: the live preview, which draws the same processed strokes as the final SVG export. See
+[Edge-mark (muscle line) control](#edge-mark-muscle-line-control) for how to use it.*
+
 The work was done with an LLM coding agent driving Blender through the Blender MCP. What we learned is
 written into project skill files (`.claude/skills/`), so the next session starts from it.
 
